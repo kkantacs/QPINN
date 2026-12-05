@@ -1,0 +1,5 @@
+torch>=2.0
+pennylane>=0.35
+numpy
+matplotlib
+jupyter
