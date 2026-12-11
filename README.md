@@ -1,8 +1,7 @@
 # Quantum PINNs from an Ensemble of Shallow Quantum Circuits
 
 Code accompanying the paper *"Quantum Physics-Informed Neural Networks from an
-Ensemble of Shallow Quantum Circuits"* (K. Barik et al., submitted to the
-*International Journal of Theoretical Physics*).
+Ensemble of Shallow Quantum Circuits"*.
 
 The proposed modular QPINN represents the solution as an average of `K`
 independent, shallow two-qubit circuits (blocks). Each block encodes the input
